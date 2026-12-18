@@ -1,0 +1,20 @@
+(base) PS C:\Users\wty05\Desktop\bdml-visiontactile-main\software-simple>   python visiontactile.py list            
+Serial ports:
+  COM11    VID:PID=0403:6015  USB Serial Port (COM11)
+  COM10    VID:PID=0403:6015  USB Serial Port (COM10)
+
+Identifying (both bridges look identical, so we ask them):
+  COM10: Nano / NeoPixel ring
+
+Cameras:
+  index 0: 1920x1080
+  index 1: 640x480
+[ WARN:0@0.001] global cap_ffmpeg_impl.hpp:1246 open VIDEOIO/FFMPEG: OpenCV should be configured with libavdevice to open a camera device
+[ERROR:0@1.478] global obsensor_uvc_stream_channel.cpp:163 cv::obsensor::getStreamChannelGroup Camera index out of range
+[ERROR:0@1.659] global obsensor_uvc_stream_channel.cpp:163 cv::obsensor::getStreamChannelGroup Camera index out of range
+(base) PS C:\Users\wty05\Desktop\bdml-visiontactile-main\software-simple> python visiontactile.py coinft --seconds 5
+No CoinFT port found. Is the sensor wired to TP9/TP10 and powered? (You can force it with --coinft-port COM7.)
+(base) PS C:\Users\wty05\Desktop\bdml-visiontactile-main\software-simple> python visiontactile.py coinft --seconds 5 --coinft-port COM11
+usage: visiontactile.py [-h] [--ring-port RING_PORT] [--coinft-port COINFT_PORT] {list,ring,coinft,camera,demo} ...
+visiontactile.py: error: unrecognized arguments: --coinft-port COM11
+(base) PS C:\Users\wty05\Desktop\bdml-visiontactile-main\software-simple>
